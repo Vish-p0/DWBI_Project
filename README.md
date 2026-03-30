@@ -50,6 +50,9 @@ The project covers end‑to‑end DWBI work:
   - `Architecture_Diagram_DWBI.drawio`, `DWBI_Architecture.drawio.png` – high‑level architecture for the DWBI solution.
   - `DWBI_ER.drawio`, `ER.drawio.png` – ER / star schema diagrams.
 
+- `Screenshots/`
+  - Exported screenshots of key steps and results for the assignment (e.g., SSIS package design, successful package execution, SQL validation outputs, and sample query results). These are mainly for the report / submission evidence.
+
 - Assignment briefs
   - `IT23439078_DWBI_Assignment_1.pdf` – student submission brief.
   - `IT3021 - DWBI - Assignment 1 - 2026.pdf` – original assignment description.
