@@ -37,7 +37,24 @@ The project covers end‑to‑end DWBI work:
     - `11_Create_Staging_Tables.sql`
     - `16_Create_AccumFact_Update_View.sql`
     - `17_Create_UpdateFactOrderItemAccum_Procedure.sql`
-  - Additional scripts (`09_`, `10_`, `12_`, `14_`, `15_`, `18_`) are for clearing test data and validating/inspecting the load.
+  - Additional scripts are for clearing test data, loading dimensions/fact, and validating/inspecting the load:
+    - `09_Clear_TestData.sql`
+    - `10_Verify_DW_Structure.sql`
+    - `12_Validate_Staging_Load.sql`
+    - `14_Validate_Staging_Data.sql`
+    - `15_Verify_FactOrderItem_AccumColumns.sql`
+    - `18_Test_AccumFact_Update_View.sql`
+    - `19_Validate_Accumulating_Fact_Update.sql`
+    - `20_Load_DimCustomer.sql`
+    - `21_Load_DimProduct.sql`
+    - `22_Load_DimCategory.sql`
+    - `23_Load_DimDepartment.sql`
+    - `24_Load_DimShipping.sql`
+    - `25_Load_DimOrder.sql`
+    - `26_Load_FactOrderItem.sql`
+    - `27_Check_FactOrderItem_RowCount.sql`
+    - `28_Check_Dimension_RowCounts.sql`
+    - `test1_dw.sql`, `test2_Staging.sql` – ad‑hoc/testing scripts used during development.
 
 - `DataCo_ETL/`
   - `DataCo_ETL.sln` – Visual Studio solution for the SSIS project.
@@ -51,7 +68,10 @@ The project covers end‑to‑end DWBI work:
   - `DWBI_ER.drawio`, `ER.drawio.png` – ER / star schema diagrams.
 
 - `Screenshots/`
-  - Exported screenshots of key steps and results for the assignment (e.g., SSIS package design, successful package execution, SQL validation outputs, and sample query results). These are mainly for the report / submission evidence.
+  - Exported screenshots of key steps and results for the assignment (e.g., SSIS package design, successful package execution, SQL validation outputs, and sample query results), organised by task:
+    - `Task4/` – notebook profiling / schema design evidence.
+    - `Task5/` – SQL DW & staging implementation evidence.
+    - `Task6/` – SSIS ETL and validation/query result evidence.
 
 - Assignment briefs
   - `IT23439078_DWBI_Assignment_1.pdf` – student submission brief.
