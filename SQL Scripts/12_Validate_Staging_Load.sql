@@ -43,7 +43,7 @@ SELECT TOP 5 * FROM dbo.Stg_AccessLogs;
 ------------------------------------------------------
 
 -- 4. Basic duplicate check (quick)
-SELECT 
+SELECT
     COUNT(*) AS TotalRows,
     COUNT(DISTINCT OrderItemID) AS DistinctOrderItems
 FROM dbo.Stg_MainData;
