@@ -59,8 +59,8 @@ HAVING COUNT(*) > 1;
 ================================ */
 
 SELECT 
-    MIN([OrderDate]) AS Min_Order_Date,
-    MAX([OrderDate]) AS Max_Order_Date
+   MIN([OrderDate]) AS Min_Order_Date,
+   MAX([OrderDate]) AS Max_Order_Date
 FROM dbo.Stg_MainData;
 
 
